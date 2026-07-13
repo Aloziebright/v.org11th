@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Verification | v.com</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="v.css">
+    <link rel="stylesheet" href="footer.css">
+</head>
+<body>
+    <!-- Header Section -->
+    <header>
+        <div class="container">
+            <nav class="main-nav">
+                <div class="logo">
+                    <i class="fas fa-shield-check"></i>
+                    <span>chetta tech</span>
+                </div>
+                
+                <div class="verification-form">
+                    <div class="scantext">
+                        <button type="button" class="scan-btn">Scan Product</button>
+                        <span></span>
+                        <!-- <button type="button" class="text-btn">Text</button> -->
+                    </div>
+                    <input type="text" class="verification-input" placeholder="Enter product code" aria-label="Enter product code for verification">
+                    <button type="button" class="verify-btn">Verify</button>
+                </div>
+                
+                <div class="hamburger-menu">
+                    <button type="button" class="hamburger-btn">
+                        <i class="fas fa-bars"></i>
+                    </button>
+                    <div class="hamburger-content">
+                        <a href="index.html" class="menu-item">Home</a>
+                        <a href="products.html" class="menu-item">Products</a>
+                        <a href="about.html" class="menu-item">About Us</a>
+                        <a href="contact.html" class="menu-item">Contact</a>
+                        <a href="support.html" class="menu-item">Support</a>
+                        <a href="faq.html" class="menu-item">FAQ</a>
+                        <a href="blog.html" class="menu-item">Blog</a>
+                        <a href="admin.html" class="menu-item">Admin</a>
+                    </div>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Secondary Navigation -->
+    <div class="secondary-nav">
+        <div class="container">
+            <div class="info-bar">
+                <div class="info-item">
+                    <i class="far fa-calendar"></i>
+                    <span id="current-date">Loading date...</span>
+                    <button type="button" class="copy-btn" data-text="date">
+                        <i class="far fa-copy"></i>
+                    </button>
+                </div>
+                <div class="info-item">
+                    <i class="far fa-clock"></i>
+                    <span id="current-time">Loading time...</span>
+                    <button type="button" class="copy-btn" data-text="time">
+                        <i class="far fa-copy"></i>
+                    </button>
+                </div>
+                <div class="info-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <span id="user-location">Detecting location...</span>
+                    <button type="button" class="copy-btn" data-text="location">
+                        <i class="far fa-copy"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <div class="container">
+            <!-- <h2 class="section-title">Featured Products</h2> -->
+            
+            <!-- Ads section loaded from ads-section.html -->
+            <div id="ads-placeholder"></div>
+
+            <section class="testimonial-strip" aria-label="Customer testimonials">
+                <div class="testimonial-strip__frame">
+                    <p class="testimonial-strip__eyebrow">Trusted by brands worldwide</p> <br>
+                    <blockquote class="testimonial-strip__quote" id="testimonial-quote">
+                        “V.com helped us reclaim our supply chain <br> and stop fake products from reaching our customers.”
+                    </blockquote>
+                    <div class="testimonial-strip__meta" id="testimonial-meta">
+                        <strong>Sarah M.</strong>
+                        <span>Founder, <br> Northstar Apparel</span>
+                    </div>                    <div class="testimonial-strip__dots" id="testimonial-dots"></div>                </div>
+            </section>
+            
+            <!-- Product Verification Code Generator -->
+            <!--
+            <div id="generator-section" style="display: none;">
+                <h2 class="section-title">Product Verification Code Generator</h2>
+                
+                <div class="generator-container">
+                    <div class="form-group">
+                        <label class="form-label" for="code-count">Number of Codes to Generate (Max: 10)</label>
+                        <input type="number" id="code-count" class="form-input" min="1" max="10" value="1">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label class="form-label" for="prefix">Product Prefix</label>
+                        <input type="text" id="prefix" class="form-input" placeholder="e.g., Mark's Chocolate Drinks">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label class="form-label" for="message">Verification Message</label>
+                        <textarea id="message" class="form-input" rows="3" placeholder="e.g., This product is directly from Mark's Chocolate Drinks"></textarea>
+                    </div>
+                    
+                    <button type="button" class="generate-btn">Generate Product Verification Code</button>
+                    
+                    <div class="generated-code">
+                        <p class="code-value" id="generated-code-value"></p>
+                        <button type="button" class="copy-code-btn">Copy Code</button>
+                    </div>
+                </div>
+            </div>
+            -->
+        </div>
+    </main>
+
+    <!-- Camera Modal -->
+    <div class="camera-modal">
+        <div class="camera-container">
+            <button type="button" class="close-camera">
+                <i class="fas fa-times"></i>
+            </button>
+            <h3>Scan Product Code</h3>
+            <div class="camera-preview">
+                <i class="fas fa-camera fa-3x"></i>
+            </div>
+            <div class="camera-controls">
+                <button type="button" class="camera-btn capture-btn">Capture Code</button>
+                <button type="button" class="camera-btn cancel-btn">Cancel</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Alert Messages -->
+    <div class="alert alert-success">
+        <i class="fas fa-check-circle alert-icon"></i>
+        <div class="alert-message">
+            <strong>Success!</strong> Product verified successfully.
+        </div>
+    </div>
+
+    <div class="alert alert-error">
+        <i class="fas fa-exclamation-circle alert-icon"></i>
+        <div class="alert-message">
+            <strong>Error!</strong> Product code not found or already used.
+        </div>
+    </div>
+
+    <!-- Footer -->
+
+
+  <footer class="modern-footer" role="contentinfo" aria-label="Site footer">
+    <div class="modern-footer__top">
+      <div class="modern-footer__brand">
+        <div class="modern-footer__logo">
+          <i class="fas fa-shield-check"></i>
+          <span>Verifi</span>
+        </div>
+        <p class="modern-footer__motto">Trusted commerce, verified confidence.</p>
+      </div>
+
+      <div class="modern-footer__contact">
+        <h3>Visit us</h3>
+        <p><i class="fas fa-map-marker-alt"></i> 18 Green Avenue, Kampala, Uganda</p>
+      </div>
+
+      <div class="modern-footer__rating">
+        <h3>Customer love</h3>
+        <div class="modern-footer__stars" aria-label="Rated 5 out of 5 stars">
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+        </div>
+        <p>4.9/5 from 12,000+ verified customers</p>
+        <div class="modern-footer__socials">
+          <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="https://x.com/" target="_blank" rel="noopener noreferrer" aria-label="X"><i class="fab fa-x-twitter"></i></a>
+          <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+        </div>
+      </div>
+    </div>
+
+    <div class="modern-footer__bottom">
+      <span>© 2026 Verifi Technologies Ltd. All rights reserved.</span>
+      <div class="modern-footer__links">
+        <a href="privacy.html">Privacy</a>
+        <a href="terms.html">Terms</a>
+        <a href="support.html">Support</a>
+      </div>
+    </div>
+  </footer>
+
+
+  <script src="footer.js"></script>
+  <script src="ads-loader.js"></script>
+  <script src="populate-ads.js"></script>
+  <script src="ad-carousel.js"></script>
+  <script src="livereload.js"></script>
+    <script src="v.js"></script>
+</body>
+</html>

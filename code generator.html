@@ -1,0 +1,99 @@
+            
+            <!DOCTYPE html>
+            <html lang="en">
+            <head>
+            <meta charset="UTF-8">
+            <meta name="viewport" content="width=device-width, initial-scale=1.0">
+            <title>Code Generator</title>
+            <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+            <link rel="stylesheet" href="v.css">
+            <link rel="stylesheet" href="footer.css">
+            </head>
+            <body>
+                <!-- Product Verification Code Generator -->
+            <div id="generator-section" style="display: block; padding: 2rem 1rem;">
+                <div style="max-width: 800px; margin: 0 auto 1rem;">
+                    <a href="index.html" style="display: inline-flex; align-items: center; gap: 0.5rem; color: #166b34; font-weight: 700; text-decoration: none;">
+                        <i class="fas fa-home"></i>
+                        <span>Back to Home</span>
+                    </a>
+                </div>
+                <h2 class="section-title">Product Verification Code Generator</h2>
+                
+                <div class="generator-container">
+                    <div class="form-group">
+                        <label class="form-label" for="code-count">Number of Codes to Generate (Max: 10)</label>
+                        <input type="number" id="code-count" class="form-input" min="1" max="10" value="1">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label class="form-label" for="prefix">Product Prefix</label>
+                        <input type="text" id="prefix" class="form-input" placeholder="e.g., Mark's Chocolate Drinks">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label class="form-label" for="message">Verification Message</label>
+                        <textarea id="message" class="form-input" rows="3" placeholder="e.g., This product is directly from Mark's Chocolate Drinks"></textarea>
+                    </div>
+                    
+                    <button type="button" class="generate-btn">Generate Product Verification Code</button>
+                    
+                    <div class="generated-code">
+                        <p class="code-value" id="generated-code-value"></p>
+                        <button type="button" class="copy-code-btn">Copy Code</button>
+                    </div>
+                </div>
+            </div>
+            <footer class="modern-footer" role="contentinfo" aria-label="Site footer">
+                <div class="modern-footer__top">
+                    <div class="modern-footer__brand">
+                        <div class="modern-footer__logo">
+                            <i class="fas fa-shield-check"></i>
+                            <span>Verifi</span>
+                        </div>
+                        <p class="modern-footer__motto">Trusted commerce, verified confidence.</p>
+                    </div>
+
+                    <div class="modern-footer__contact">
+                        <h3>Visit us</h3>
+                        <p><i class="fas fa-map-marker-alt"></i> 18 Green Avenue, Kampala, Uganda</p>
+                    </div>
+
+                    <div class="modern-footer__rating">
+                        <h3>Customer love</h3>
+                        <div class="modern-footer__stars" aria-label="Rated 5 out of 5 stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p>4.9/5 from 12,000+ verified customers</p>
+                        <div class="modern-footer__socials">
+                            <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                            <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                            <a href="https://x.com/" target="_blank" rel="noopener noreferrer" aria-label="X"><i class="fab fa-x-twitter"></i></a>
+                            <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="modern-footer__bottom">
+                    <span>© 2026 Verifi Technologies Ltd. All rights reserved.</span>
+                    <div class="modern-footer__links">
+                        <a href="#">Privacy</a>
+                        <a href="#">Terms</a>
+                        <a href="#">Support</a>
+                    </div>
+                </div>
+            </footer>
+
+                            <script src="v.js"></script>
+
+            </body>
+
+            </html>
+            
+            
+            
+            
